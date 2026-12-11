@@ -1,0 +1,15 @@
+Is question ko solve karte waqt maine sabse pehle yeh samjha ki program ko ek text file padhni hai aur usmein lines, words aur characters count karne hain. Saath hi, user ko menu se apni choice select karni hai.
+
+File ke counts nikalne ke liye maine get_document_statistics() function banaya. Yeh document.txt ko kholta hai aur readlines() se uski lines read karta hai. Phir main lines ko count karta hoon, split() se har line ke words alag karke unka total nikalta hoon, aur characters ko jod kar final count deta hoon. Is count mein spaces aur line breaks bhi shamil hain.
+
+Document ko line numbers ke saath dikhane ke liye maine display_document() function banaya. Yeh file ko ek line karke read karta hai aur har line ke aage uska number print karta hai.
+
+Uske baad maine main() mein simple menu add kiya. Option 1 se statistics report milti hai, option 2 se document line numbers ke saath dikhta hai, aur option 3 choose karne par goodbye message aata hai aur program band ho jata hai.
+
+Agar document.txt na mile ya file read karte waqt koi problem ho, toh program error message dikhata hai. Isse user ko pata chalta hai ki issue kya hai.
+
+Testing ke liye maine document.txt mein sample text bhi rakha hai. Program chalane ke liye dono files ek hi folder mein rakho, terminal mein us folder par jao, aur yeh command chalao:
+
+python solution.py
+
+Phir menu mein 1, 2, ya 3 enter karke program use kar sakte ho.

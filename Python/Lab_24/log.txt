@@ -1,0 +1,17 @@
+# **Lab 24 – Student Result Analysis System**
+
+### **1. Thinking Process** ###
+
+1. I planned to read student result data from a CSV file and present it in an organized table.
+2. I used Python's `csv` module and `csv.DictReader` so each row is accessed by column names.
+3. I created `read_all_students()` to display every available student record.
+4. I created `filter_students_above_threshold()` to list students who score more than 50 marks and count them.
+5. I added a menu loop so the user can view all records, apply the filter, or exit.
+
+### **2. Errors Faced While Writing the Code** ###
+
+1. I initially found it confusing to access CSV values by headers instead of by numeric indexes.
+2. I had to convert the `Marks` value to an integer before comparing it with the threshold.
+3. I used `try-except` blocks to handle a missing CSV file and invalid integer marks.
+4. I faced some difficulty formatting the table with consistent column widths, which I resolved using formatted strings.
+5. I added checks for empty result sets so the program clearly reports when no records or matches exist.

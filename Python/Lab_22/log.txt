@@ -1,0 +1,17 @@
+# **Lab 22 – Keyword Search Utility**
+
+### **1. Thinking Process** ###
+
+1. I decided to create a menu-driven utility that searches a text document and can also display the complete document.
+2. I used `pathlib.Path` to check whether the specified file exists before opening it.
+3. I created `search_keyword()` to find matching lines, case-insensitive occurrences, and the total number of matches.
+4. I created `display_document()` to print every line with a line number.
+5. I used a `while` loop and menu choices so the program remains active until the user exits.
+
+### **2. Errors Faced While Writing the Code** ###
+
+1. I initially needed to distinguish between matching lines and the total occurrence count.
+2. I faced difficulty in making keyword searches case-insensitive, so I converted both the text and keyword to lowercase.
+3. I had to handle missing files and read errors using `FileNotFoundError`, `OSError`, and `UnicodeError`.
+4. I was careful to strip newline characters before formatting the matching lines and line-numbered output.
+5. I used input validation so an empty keyword does not trigger a search.

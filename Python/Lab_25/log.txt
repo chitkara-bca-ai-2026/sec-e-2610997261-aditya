@@ -1,0 +1,17 @@
+# **Lab 25 – Scientific Data Processing**
+
+### **1. Thinking Process** ###
+
+1. I decided to use a NumPy array because it allows mathematical operations to be performed on every reading at once.
+2. I first accepted the number of readings and stored the user-entered values in a NumPy array.
+3. I displayed the original array together with its shape, size, data type, and number of dimensions.
+4. I created a zero array with the same number of elements and displayed it.
+5. I used arithmetic operations to adjust and scale all readings with one operation instead of processing each value separately.
+
+### **2. Errors Faced While Writing the Code** ###
+
+1. I initially needed to understand the difference between Python lists and NumPy arrays.
+2. I had to use `np.array()` and `float()` so experimental readings are stored as numerical values.
+3. I faced confusion while checking array properties, so I used `shape`, `size`, `dtype`, and `ndim`.
+4. I used `np.zeros(n)` for a correctly sized array of zero values.
+5. I verified that adjustment is added element-wise and scaling is applied element-wise to the original readings.

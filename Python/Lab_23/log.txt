@@ -1,0 +1,17 @@
+# **Lab 23 – Student Marks Ledger**
+
+### **1. Thinking Process** ###
+
+1. I planned a menu-based student marks program that can display records, add records, and calculate the class average.
+2. I used the `os` module to create `student_marks.txt` with sample data if the file does not already exist.
+3. I used `store_student()` to append a student's name and marks to the text file.
+4. I created `display_and_calculate_average()` to read the records, validate their format, and calculate totals and average marks.
+5. I used a `while` loop so the menu remains available until the Exit option is selected.
+
+### **2. Errors Faced While Writing the Code** ###
+
+1. I initially found it difficult to store and split comma-separated records correctly.
+2. I had to convert marks from strings to integers before calculating the class average.
+3. I faced confusion about file opening modes and used append (`a`) mode for writing and read (`r`) mode for reading.
+4. I used a `try-except` block with `ValueError` to prevent invalid integer input from stopping the program.
+5. I added marks validation to ensure values remain between 0 and 100.

@@ -1,0 +1,17 @@
+# **Lab 26 – Image Data Processing Tool**
+
+### **1. Thinking Process** ###
+
+1. I decided to represent the image as a 4x4 NumPy array generated from values 10 to 160.
+2. I used indexing to retrieve the top-left and bottom-right pixels and to inspect any valid user-selected position.
+3. I used column slicing to extract a complete column from the image.
+4. I created a copy of the top-left 2x2 crop before increasing its brightness so the original image remains unchanged.
+5. I used reshape, transpose, and flatten operations to demonstrate different ways of viewing and rearranging image data.
+
+### **2. Errors Faced While Writing the Code** ###
+
+1. I initially needed to distinguish positive indexing from negative indexing.
+2. I found it important to validate row and column indexes so they stay between 0 and 3.
+3. I learned that `image[0:2, 0:2].copy()` is useful because a copied crop can be modified without changing the original array.
+4. I faced confusion about column slicing and used `image[:, column]` to select all rows of the chosen column.
+5. I verified that `reshape()`, `.T`, and `flatten()` display or organize the data differently without losing the original grid structure.

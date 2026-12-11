@@ -1,0 +1,17 @@
+# **Lab 27 – Data Analysis and Variation Tool**
+
+### **1. Thinking Process** ###
+
+1. I planned to accept a dataset from the user and convert it into a NumPy array for statistical analysis.
+2. I used NumPy functions to calculate the sum, mean, minimum, maximum, variance, and standard deviation.
+3. I formatted the dataset summary and spread measures for clear output.
+4. I compared the standard deviation with 10 to classify the dataset as having low or high variation.
+5. I used a boolean NumPy expression to filter values that are greater than the calculated mean.
+
+### **2. Errors Faced While Writing the Code** ###
+
+1. I initially needed to convert the entered Python list into a NumPy array before applying array methods.
+2. I faced confusion about the difference between NumPy variance and standard deviation, so I used `np.var()` and `np.std()` separately.
+3. I had to format decimal values with `round()` to keep the statistical report readable.
+4. I used a Boolean mask with `data > mean` to identify above-average values.
+5. I verified that values equal to the mean are excluded while values strictly above it are included.
