@@ -1,34 +1,26 @@
 import pandas as pd
 
-# Read the sales CSV from the Python folder regardless of the working directory.
-df = pd.read_csv("./Lab_29/sales_data.csv")
-
-# Display the basic information and first few records.
-print("Shape:", df.shape)
+# 1. Load the Sales CSV Dataset
+df = pd.read_csv('./Lab_29/sales_data.csv')
+print(df)
+print(df.shape)
 print(df.head())
 
-# Ask the user for the minimum transaction amount.
-min=float(input("Enter minimum amount: "))
+# 2. Filter by Minimum Amount
+min_amt = float(input("Enter minimum amount: "))
+res_amt = df[df["Amount"] >= min_amt]
 
-# Filter the DataFrame to keep records above the entered amount.
-filtered_df = df[df['Amount'] > min]
-
-# Display a message when no matching records are found.
-if filtered_df.empty:
-    print("No records found")
+if len(res_amt) > 0:
+    print(res_amt)
+    print("Count:", len(res_amt))
 else:
-    print("Filtered Data:")
-    print(filtered_df)
+    print("No matching rows found.")
 
-# Ask the user for a city and apply both city and amount filters.
-city = input("Enter city name: ")
+# 3. Filter by City & Amount (Combined Condition)
+city = input("Enter city: ")
+res_city_amt = df[(df["City"] == city) & (df["Amount"] >= min_amt)]
 
-# Keep records that match the city and have an amount above the minimum.
-city_df = df[(df['City'].str.lower() == city.strip().lower()) & (df['Amount'] > min)]
-print("Data for", city.strip().lower() + ":")
-
-# Display the city-specific result or a no-records message.
-if city_df.empty:
-    print("No records found")
+if len(res_city_amt) > 0:
+    print(res_city_amt)
 else:
-    print(city_df)
+    print("No matching rows found.")
