@@ -1,0 +1,18 @@
+# **Lab 28 - Employee Records Management System**
+
+### **1. Thinking Process** ###
+
+1. I planned to store employee details as dictionaries of column names and values.
+2. I used pandas to convert the employee records into a DataFrame.
+3. I displayed the complete employee table, shape, column names, and the first three rows.
+4. I calculated the minimum, maximum, and mean salary from the Salary column.
+5. I added a Bonus column equal to 10 percent of each employee's salary.
+6. I accepted a department name from the user and filtered the DataFrame without considering letter case.
+
+### **2. Errors Faced While Writing the Code** ###
+
+1. I initially needed to organize the employee data as matching lists inside a dictionary.
+2. I used `pd.DataFrame(employees)` to convert the dictionary into a pandas table.
+3. I used `df.to_string(index=False)` to display the DataFrame clearly without index numbers.
+4. I used the pandas `min()`, `max()`, and `mean()` functions to calculate salary statistics.
+5. I used `str.lower()` for both the department column and user input so filtering would work regardless of case.

@@ -1,0 +1,18 @@
+# **Lab 29 - Sales Data Filtering**
+
+### **1. Thinking Process** ###
+
+1. I planned to load the sales records from the CSV file into a pandas DataFrame.
+2. I displayed the dataset shape and a preview to inspect the available records.
+3. I asked for a minimum transaction amount and filtered the data to show records above it.
+4. I handled the case where no records matched the amount filter.
+5. I asked for a city and filtered the data by both city and minimum amount, comparing city names without considering letter case.
+6. I displayed a message when the city and amount filters returned no records.
+
+### **2. Errors Faced While Writing the Code** ###
+
+1. I needed to use the correct path to read the sales CSV from the Python folder.
+2. I used pandas DataFrame filtering to keep only transactions with an amount greater than the entered minimum.
+3. I checked whether each filtered DataFrame was empty before displaying its records.
+4. I used `str.lower()` and `strip()` so city matching works despite differences in letter case or surrounding spaces.
+5. I combined the city and amount conditions with `&` to apply both filters at once.

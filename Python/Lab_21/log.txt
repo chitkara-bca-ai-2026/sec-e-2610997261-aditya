@@ -12,4 +12,4 @@ Testing ke liye maine document.txt mein sample text bhi rakha hai. Program chala
 
 python solution.py
 
-Phir menu mein 1, 2, ya 3 enter karke program use kar sakte ho.
+Phir menu mein 1, 2, ya 3 enter karke program use kar sakte ho.  
