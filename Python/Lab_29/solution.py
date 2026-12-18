@@ -1,7 +1,7 @@
 import pandas as pd
 
 # Read the sales CSV from the Python folder regardless of the working directory.
-df = pd.read_csv("./Python/sales_data.csv")
+df = pd.read_csv("./Lab_29/sales_data.csv")
 
 # Display the basic information and first few records.
 print("Shape:", df.shape)
