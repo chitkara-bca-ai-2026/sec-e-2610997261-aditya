@@ -1,0 +1,23 @@
+# **Lab 28 - Employee Record Management System**
+
+### **1. Thinking Process** ###
+
+1. I planned to create an employee dataset with ID, name, department, and salary columns.
+2. I used a pandas DataFrame to store the records and display them in a table format.
+3. I accessed the DataFrame shape and column names to provide basic information about the dataset.
+4. I used the `head()` method to display only the first three employee records.
+5. I calculated the average, highest, and lowest salaries using pandas column operations.
+6. I added a `Bonus` column equal to 10 percent of each employee's salary.
+7. I accepted a department name from the user and filtered employees belonging to that department.
+8. I used case-insensitive string comparison so department names work regardless of letter case.
+
+### **2. Errors Faced While Writing the Code** ###
+
+1. I used `pd.DataFrame()` to organize the employee records into named rows and columns.
+2. I used `df.shape` to obtain the number of rows and columns instead of manually counting records.
+3. I used `df.head(3)` to limit the preview to the first three employees.
+4. I accessed the `Salary` column with `df['Salary']` and applied `mean()`, `max()`, and `min()`.
+5. I used `df['Bonus'] = df['Salary'] * 0.10` to calculate the bonus for every employee.
+6. I used `strip()` to remove accidental spaces around the department entered by the user.
+7. I used `str.lower()` for both the DataFrame department values and the entered department name.
+8. I applied a Boolean filter to `df` so only matching employee records are displayed.
